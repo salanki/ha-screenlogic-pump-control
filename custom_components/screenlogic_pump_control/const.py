@@ -1,0 +1,11 @@
+DOMAIN = "screenlogic_pump_control"
+
+DEFAULT_SCAN_INTERVAL = 30
+
+MAX_PUMPS = 8
+MAX_PUMP_PRESETS = 8
+
+MIN_RPM = 400
+MAX_RPM = 3450
+MIN_GPM = 15
+MAX_GPM = 130

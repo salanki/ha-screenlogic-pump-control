@@ -1,0 +1,14 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ScreenLogic Pump Control",
+        "description": "This integration adds pump speed control to the existing ScreenLogic integration. Make sure ScreenLogic is set up first."
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured",
+      "screenlogic_not_found": "ScreenLogic integration not found. Please set it up first."
+    }
+  }
+}
